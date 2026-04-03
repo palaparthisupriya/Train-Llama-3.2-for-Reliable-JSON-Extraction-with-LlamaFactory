@@ -1,0 +1,21 @@
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+doc_1.txt,"{""vendor"": ""Infosys Ltd"", ""invoice_number"": ""INV-8",True,True,1.0,1.0,Clean JSON
+doc_2.txt,"{""vendor"": ""Infosys Ltd"", ""invoice_number"": ""INV-7",True,True,1.0,1.0,Clean JSON
+doc_3.txt,"{""vendor"": ""Global Logistics"", ""invoice_number"": """,True,True,1.0,1.0,Clean JSON
+doc_4.txt,"{""vendor"": ""Reliance Industries"", ""invoice_number""",True,True,1.0,1.0,Clean JSON
+doc_5.txt,"{""vendor"": ""Office Depot"", ""invoice_number"": ""INV-",True,True,1.0,1.0,Clean JSON
+doc_6.txt,"{""vendor"": ""Office Depot"", ""invoice_number"": ""INV-",True,True,1.0,1.0,Clean JSON
+doc_7.txt,"{""vendor"": ""Global Logistics"", ""invoice_number"": """,True,True,1.0,1.0,Clean JSON
+doc_8.txt,"{""vendor"": ""Infosys Ltd"", ""invoice_number"": ""INV-9",True,True,1.0,1.0,Clean JSON
+doc_9.txt,"{""vendor"": ""Global Logistics"", ""invoice_number"": """,True,True,1.0,1.0,Clean JSON
+doc_10.txt,"{""vendor"": ""Infosys Ltd"", ""invoice_number"": ""INV-7",True,True,1.0,1.0,Clean JSON
+doc_11.txt,"{""vendor"": ""Global Logistics"", ""invoice_number"": """,True,True,1.0,1.0,Clean JSON
+doc_12.txt,"{""vendor"": ""Office Depot"", ""invoice_number"": ""INV-",True,True,1.0,1.0,Clean JSON
+doc_13.txt,"{""buyer"": ""Tech Solutions"", ""supplier"": ""Logistics",True,True,1.0,1.0,Clean JSON
+doc_14.txt,"{""buyer"": ""Green Energy"", ""supplier"": ""Logistics P",True,True,1.0,1.0,Clean JSON
+doc_15.txt,"{""buyer"": ""Green Energy"", ""supplier"": ""Global Part",True,True,1.0,1.0,Clean JSON
+doc_16.txt,"{""buyer"": ""Acme Corp"", ""supplier"": ""Logistics Plus",True,True,1.0,1.0,Clean JSON
+doc_17.txt,"{""buyer"": ""Acme Corp"", ""supplier"": ""Global Parts"",",True,True,1.0,1.0,Clean JSON
+doc_18.txt,"{""buyer"": ""Retail Giants"", ""supplier"": ""Raw Materi",True,True,1.0,1.0,Clean JSON
+doc_19.txt,"{""buyer"": ""Manufacturing Hub"", ""supplier"": ""Logist",True,True,1.0,1.0,Clean JSON
+doc_20.txt,"{""buyer"": ""Manufacturing Hub"", ""supplier"": ""Global",True,True,1.0,1.0,Clean JSON

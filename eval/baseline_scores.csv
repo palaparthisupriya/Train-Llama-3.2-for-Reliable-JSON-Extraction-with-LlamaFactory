@@ -1,0 +1,21 @@
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+doc_1.txt,"Here is the extracted data: ```json {   ""invoice_n",False,False,0.8888888888888888,0.8888888888888888,Markdown
+doc_2.txt,"```json {   ""vendor"": ""Infosys Ltd"",   ""invoice_nu",False,True,1.0,1.0,Markdown
+doc_3.txt,"{   ""vendor"": ""Global Logistics"",   ""invoice_numbe",True,True,1.0,0.8888888888888888,Clean
+doc_4.txt,"Here is the extracted data: ```json {   ""invoice_n",False,False,0.8888888888888888,0.8888888888888888,Markdown
+doc_5.txt,"```json {   ""vendor"": ""Office Depot"",   ""invoice_n",False,True,1.0,0.8888888888888888,Markdown
+doc_6.txt,"Here is the extracted data: ```json {   ""invoice_n",False,False,0.8888888888888888,0.8888888888888888,Markdown
+doc_7.txt,"Here is the extracted data: ```json {   ""vendor"": ",False,True,1.0,1.0,Markdown
+doc_8.txt,"```json {   ""vendor"": ""Infosys Ltd"",   ""invoice_nu",False,True,1.0,1.0,Markdown
+doc_9.txt,"Here is the extracted data: ```json {   ""vendor"": ",False,True,1.0,1.0,Markdown
+doc_10.txt,"Here is the extracted data: {   ""vendor"": ""Infosys",False,False,0.0,0.0,Clean
+doc_11.txt,"Here is the extracted data: ```json {   ""vendor"": ",False,True,1.0,1.0,Markdown
+doc_12.txt,"Here is the extracted data: ```json {   ""vendor"": ",False,True,1.0,0.8888888888888888,Markdown
+doc_13.txt,"Here is the extracted data: ```json {   ""buyer"": """,False,True,1.0,1.0,Markdown
+doc_14.txt,"{   ""buyer"": ""Green Energy"",   ""supplier"": ""Logist",True,True,1.0,0.875,Clean
+doc_15.txt,"Here is the extracted data: {   ""supplier"": ""Globa",False,False,0.0,0.0,Clean
+doc_16.txt,"```json {   ""buyer"": ""Acme Corp"",   ""supplier"": ""L",False,True,1.0,1.0,Markdown
+doc_17.txt,"{   ""buyer"": ""Acme Corp"",   ""supplier"": ""Global Pa",True,True,1.0,0.875,Clean
+doc_18.txt,"Here is the extracted data: ```json {   ""supplier""",False,False,0.875,0.875,Markdown
+doc_19.txt,"```json {   ""buyer"": ""Manufacturing Hub"",   ""suppl",False,True,1.0,1.0,Markdown
+doc_20.txt,"```json {   ""buyer"": ""Manufacturing Hub"",   ""suppl",False,True,1.0,0.875,Markdown
